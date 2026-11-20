@@ -6,4 +6,4 @@ mkdir -p weights
 for k in 1 2 3 4 5; do
   curl -L --fail -o weights/judge-s$k.pt "$URL/judge-s$k.pt"
 done
-sha256sum -c weights/SHA256SUMS
+(cd weights && sha256sum -c SHA256SUMS)
