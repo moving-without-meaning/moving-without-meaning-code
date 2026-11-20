@@ -1,0 +1,36 @@
+{
+ "description": "rag_coverage: samples whose marked word is in RAG-Gesture's BEAT2 retrieval library, and the win-rate gain of retrieval on those samples. semtalk_gate: share of SemTalk's semantic-gate-on tokens that fall inside BEAT2's annotated meaningful (deictic, iconic, metaphoric) gesture spans, against the share of all tokens inside those spans (chance), on BEAT2 speaker-2 test recordings.",
+ "rag_coverage": {
+  "grw": {
+   "n_windows": 605,
+   "n_windows_word_in_library": 364,
+   "retrieval_on_minus_off_winrate_covered": [
+    0.056207772738634684,
+    0.02773139498931762,
+    0.08918042732162657
+   ]
+  },
+  "seamless": {
+   "n_windows": 1099,
+   "n_windows_word_in_library": 437,
+   "retrieval_on_minus_off_winrate_covered": [
+    0.09492966052243561,
+    0.05269417281918399,
+    0.13695482105096002
+   ]
+  },
+  "beat2": {
+   "n_windows": 443,
+   "n_windows_word_in_library": 424,
+   "retrieval_on_minus_off_winrate_covered": [
+    0.06049822560450768,
+    0.01248911276655244,
+    0.11070864074733616
+   ]
+  }
+ },
+ "semtalk_gate": {
+  "gate_on_inside_meaningful_spans": 0.24440298507462688,
+  "all_tokens_inside_meaningful_spans": 0.20866372980910425
+ }
+}

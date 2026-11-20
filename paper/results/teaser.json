@@ -1,0 +1,63 @@
+{
+ "description": "Per-clip numbers of the teaser sample (GRW, marked word 'huge'): FGD, beat consistency and diversity on this sample alone, and the clip's win rate against the 33 references for the word (SER = 1500 + 400 log10(w / (1 - w))). The win rates come from the judge variant trained without word descriptions, not from the released checkpoints.",
+ "window": "grw-v2-000461",
+ "word": "huge",
+ "clips": {
+  "ground_truth": {
+   "fgd": 12.567327520501582,
+   "beat_consistency": 0.4845937870779855,
+   "diversity": 6.477522649684874,
+   "references_beaten": 28,
+   "n_references": 33,
+   "winrate": 0.8484848484848485
+  },
+  "gesturelsm": {
+   "fgd": 5.019268736987653,
+   "beat_consistency": 0.5347421237471419,
+   "diversity": 9.222967067686449,
+   "references_beaten": 32,
+   "n_references": 33,
+   "winrate": 0.9696969696969697
+  },
+  "mambatalk": {
+   "fgd": 5.05395641502971,
+   "beat_consistency": 0.4620267373459972,
+   "diversity": 11.640315208114496,
+   "references_beaten": 15,
+   "n_references": 33,
+   "winrate": 0.45454545454545453
+  },
+  "miburi": {
+   "fgd": 7.169421535168695,
+   "beat_consistency": 0.6073082924705947,
+   "diversity": 12.83390025932248,
+   "references_beaten": 6,
+   "n_references": 33,
+   "winrate": 0.18181818181818182
+  },
+  "emage": {
+   "fgd": 5.4204765908037364,
+   "beat_consistency": 0.3807839257913072,
+   "diversity": 7.227046678046219,
+   "references_beaten": 4,
+   "n_references": 33,
+   "winrate": 0.12121212121212122
+  },
+  "semtalk": {
+   "fgd": 7.080419338417395,
+   "beat_consistency": 0.6298873517068946,
+   "diversity": 11.573006253282562,
+   "references_beaten": 1,
+   "n_references": 33,
+   "winrate": 0.030303030303030304
+  },
+  "rag_gesture_retrieval": {
+   "fgd": 6.426350244509151,
+   "beat_consistency": 0.6037240701937842,
+   "diversity": 13.521147912289916,
+   "references_beaten": 29,
+   "n_references": 33,
+   "winrate": 0.8787878787878788
+  }
+ }
+}

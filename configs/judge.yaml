@@ -1,0 +1,43 @@
+# Judge training recipe of the paper (one model; the release ensemble is five seeds).
+# For reading only: the defaults of `python -m mwm.train.train_judge` are the source of truth and equal these values.
+seeds: [20260927, 20260928, 20260929, 202609210, 202609211]
+
+data:
+  clips: data/clips                    # <dataset>/motion.npy + manifest.jsonl for seamless, grw, beat2
+  swaps: data/clips/dev_swaps.jsonl    # LLM word swaps of dev clips, extra negatives for selection (optional)
+  init: runs/pretrain/best.pt          # masked-motion pretraining (configs/pretrain.yaml)
+
+model:
+  motion_encoder: {d_model: 512, dilations: [1, 2, 4, 8, 16, 32], dropout: 0.1}   # from the init checkpoint
+  text: {model: t5-base, revision: a9723ea7f1b39c1eae772870f3b547bf6ef7e6c1, tuned_blocks: 4, max_tokens: 64,
+         normalize_sentences: true}
+
+schedule:
+  epochs: 40
+  steps_per_epoch: 150
+  warmup_steps: 300                    # lr factor min(1, (s+1)/300) * 0.5 * (1 + cos(pi * min(1, s/6000)))
+  t5_dropout_from_epoch: 2             # T5 is in eval mode during epoch 1
+  patience: 8                          # epochs without a better dev score
+
+batch:
+  clips: 192                           # gestured clips; counts per dataset ~ multinomial(192, [1/3, 1/3, 1/3])
+  no_gesture_clips: 48                 # GRW clips in which the word is not gestured
+  augmentation: {mirror_p: 0.5, noise_sigma: 0.05, frame_mask_p: 0.15}
+
+loss:
+  pooling: smooth max over 60 frames, temperature 0.07
+  contrastive: {temperature: 0.05, w_t2m: 0.5, mask: [same marked word, other dataset]}
+  yes_no: {head_init: [log 10, -3], averaged: per dataset, no_gesture_weight: 1.0}
+  cross_dataset: {weight: 1.0, k: 7}
+
+optimizer:
+  type: AdamW
+  weight_decay: 0.02                   # 0 for T5
+  lr: {motion_encoder: 1.0e-4, text_heads_and_yes_no_head: 2.0e-4, t5: 2.0e-5}
+  grad_clip: 1.0                       # motion/text towers and T5; not the yes/no head
+
+selection:
+  metric: single-pair balanced accuracy, one threshold over a 981-quantile grid
+  dev_datasets: [seamless, grw]
+  pairs: [match, other word, word swap, no gesture]
+  pair_seed: 11

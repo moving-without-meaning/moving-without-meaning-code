@@ -1,0 +1,403 @@
+{
+ "description": "Generators rerun with two more inference seeds (seed 0 = the benchmark run; EMAGE, CaMN, DisCo and SemTalk are deterministic). SER per seed, spread = max - min over seeds, floor tests ('above' / 'below' / 'n.s.', Bonferroni over 11 rows), Spearman of the generator order against seed 0, and the 55-pair test per seed and for the 3-seed mean.",
+ "generators": {
+  "camn": {
+   "ood_ser_by_seed": [
+    1264.0883150932766,
+    1264.0883150932766,
+    1264.0883150932766
+   ],
+   "beat2_ser_by_seed": [
+    1365.1896460147523,
+    1365.1896460147523,
+    1365.1896460147523
+   ],
+   "ood_ser_mean": 1264.0883150932766,
+   "beat2_ser_mean": 1365.1896460147523,
+   "ood_spread": 0.0,
+   "beat2_spread": 0.0,
+   "other_word_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "disco": {
+   "ood_ser_by_seed": [
+    1269.9061476663671,
+    1269.9061476663671,
+    1269.9061476663671
+   ],
+   "beat2_ser_by_seed": [
+    1350.4927535719537,
+    1350.4927535719537,
+    1350.4927535719537
+   ],
+   "ood_ser_mean": 1269.9061476663671,
+   "beat2_ser_mean": 1350.4927535719537,
+   "ood_spread": 0.0,
+   "beat2_spread": 0.0,
+   "other_word_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "emage": {
+   "ood_ser_by_seed": [
+    1260.934495982562,
+    1260.934495982562,
+    1260.934495982562
+   ],
+   "beat2_ser_by_seed": [
+    1323.021696039091,
+    1323.021696039091,
+    1323.021696039091
+   ],
+   "ood_ser_mean": 1260.934495982562,
+   "beat2_ser_mean": 1323.021696039091,
+   "ood_spread": 0.0,
+   "beat2_spread": 0.0,
+   "other_word_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "gesturelsm": {
+   "ood_ser_by_seed": [
+    1266.3367731630435,
+    1263.5767286429573,
+    1265.9138004874244
+   ],
+   "beat2_ser_by_seed": [
+    1378.9236432754,
+    1380.220426943719,
+    1380.1429945212285
+   ],
+   "ood_ser_mean": 1265.2782632337537,
+   "beat2_ser_mean": 1379.762693130407,
+   "ood_spread": 2.7600445200862396,
+   "beat2_spread": 1.2967836683189944,
+   "other_word_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "mambatalk": {
+   "ood_ser_by_seed": [
+    1282.2933227016767,
+    1282.0123828717587,
+    1283.5174227729456
+   ],
+   "beat2_ser_by_seed": [
+    1362.3935475492963,
+    1362.600493889405,
+    1361.2663200267843
+   ],
+   "ood_ser_mean": 1282.60839152693,
+   "beat2_ser_mean": 1362.0871606573496,
+   "ood_spread": 1.5050399011868194,
+   "beat2_spread": 1.3341738626206734,
+   "other_word_floor_ood_by_seed": [
+    "above",
+    "above",
+    "above"
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "miburi": {
+   "ood_ser_by_seed": [
+    1247.1379688364252,
+    1252.565809903604,
+    1248.2898344957011
+   ],
+   "beat2_ser_by_seed": [
+    1328.315460202648,
+    1327.0930062392258,
+    1318.2017796495306
+   ],
+   "ood_ser_mean": 1249.3409028638835,
+   "beat2_ser_mean": 1324.5640545135743,
+   "ood_spread": 5.427841067178861,
+   "beat2_spread": 10.11368055311732,
+   "other_word_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "rag_gesture_no_retrieval": {
+   "ood_ser_by_seed": [
+    1268.088958341425,
+    1265.6123532991232,
+    1272.392683682828
+   ],
+   "beat2_ser_by_seed": [
+    1380.7518484507282,
+    1383.3444604081685,
+    1390.2886669307275
+   ],
+   "ood_ser_mean": 1268.711147691825,
+   "beat2_ser_mean": 1384.809856282169,
+   "ood_spread": 6.780330383704722,
+   "beat2_spread": 9.536818479999283,
+   "other_word_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "rag_gesture_retrieval": {
+   "ood_ser_by_seed": [
+    1302.8525135795417,
+    1300.633917458393,
+    1301.417111858611
+   ],
+   "beat2_ser_by_seed": [
+    1422.2943741049837,
+    1425.849349316204,
+    1431.2969813170143
+   ],
+   "ood_ser_mean": 1301.6357677384206,
+   "beat2_ser_mean": 1426.4884292411423,
+   "ood_spread": 2.218596121148721,
+   "beat2_spread": 9.002607212030625,
+   "other_word_floor_ood_by_seed": [
+    "above",
+    "above",
+    "above"
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "semtalk": {
+   "ood_ser_by_seed": [
+    1287.334221934705,
+    1287.334221934705,
+    1287.334221934705
+   ],
+   "beat2_ser_by_seed": [
+    1342.9033252934619,
+    1342.9033252934619,
+    1342.9033252934619
+   ],
+   "ood_ser_mean": 1287.334221934705,
+   "beat2_ser_mean": 1342.9033252934619,
+   "ood_spread": 0.0,
+   "beat2_spread": 0.0,
+   "other_word_floor_ood_by_seed": [
+    "above",
+    "above",
+    "above"
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "streamtalk": {
+   "ood_ser_by_seed": [
+    1268.2509784971112,
+    1271.4020586500033,
+    1265.2008522584401
+   ],
+   "beat2_ser_by_seed": [
+    1363.2022784026233,
+    1359.575726987421,
+    1378.3665179018549
+   ],
+   "ood_ser_mean": 1268.2953841316905,
+   "beat2_ser_mean": 1367.1171970775529,
+   "ood_spread": 6.201206391563119,
+   "beat2_spread": 18.790790914433956,
+   "other_word_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "syntalker": {
+   "ood_ser_by_seed": [
+    1281.2401869195091,
+    1278.4338112375801,
+    1275.1121130047893
+   ],
+   "beat2_ser_by_seed": [
+    1343.025726724719,
+    1344.2652613061675,
+    1341.1163557889322
+   ],
+   "ood_ser_mean": 1278.2722152021024,
+   "beat2_ser_mean": 1342.8044953926872,
+   "ood_spread": 6.128073914719835,
+   "beat2_spread": 3.1489055172353346,
+   "other_word_floor_ood_by_seed": [
+    "above",
+    "n.s.",
+    "n.s."
+   ],
+   "no_gesture_floor_ood_by_seed": [
+    "n.s.",
+    "n.s.",
+    "n.s."
+   ]
+  },
+  "ground_truth": {
+   "ood_ser_by_seed": [
+    1507.0001734440464,
+    1507.0001734440464,
+    1507.0001734440464
+   ],
+   "beat2_ser_by_seed": [
+    1473.1420475626098,
+    1473.1420475626098,
+    1473.1420475626098
+   ],
+   "ood_ser_mean": 1507.0001734440464,
+   "beat2_ser_mean": 1473.1420475626098,
+   "ood_spread": 0.0,
+   "beat2_spread": 0.0
+  },
+  "other_word": {
+   "ood_ser_by_seed": [
+    1252.8791995035801,
+    1252.8791995035801,
+    1252.8791995035801
+   ],
+   "beat2_ser_by_seed": [
+    1323.1981997215942,
+    1323.1981997215942,
+    1323.1981997215942
+   ],
+   "ood_ser_mean": 1252.8791995035801,
+   "beat2_ser_mean": 1323.1981997215942,
+   "ood_spread": 0.0,
+   "beat2_spread": 0.0
+  },
+  "no_gesture": {
+   "ood_ser_by_seed": [
+    1275.3199666156897,
+    1275.3199666156897,
+    1275.3199666156897
+   ],
+   "beat2_ser_by_seed": [
+    1374.9643615702457,
+    1374.9643615702457,
+    1374.9643615702457
+   ],
+   "ood_ser_mean": 1275.3199666156897,
+   "beat2_ser_mean": 1374.9643615702457,
+   "ood_spread": 0.0,
+   "beat2_spread": 0.0
+  }
+ },
+ "spearman_vs_seed0": {
+  "ood_s0_vs_1": 0.9818181818181818,
+  "ood_s0_vs_2": 0.9545454545454546,
+  "ood_s0_vs_mean": 0.990909090909091,
+  "beat2_s0_vs_1": 0.990909090909091,
+  "beat2_s0_vs_2": 0.9727272727272729,
+  "beat2_s0_vs_mean": 0.9818181818181818
+ },
+ "pairs": {
+  "0": {
+   "n_separated": 8,
+   "half_width_ser": 32.30885824539672,
+   "separated": [
+    "camn|rag_gesture_retrieval",
+    "emage|rag_gesture_retrieval",
+    "gesturelsm|rag_gesture_retrieval",
+    "mambatalk|miburi",
+    "miburi|rag_gesture_retrieval",
+    "miburi|semtalk",
+    "miburi|syntalker",
+    "rag_gesture_no_retrieval|rag_gesture_retrieval"
+   ]
+  },
+  "1": {
+   "n_separated": 6,
+   "half_width_ser": 32.33867856735086,
+   "separated": [
+    "camn|rag_gesture_retrieval",
+    "emage|rag_gesture_retrieval",
+    "mambatalk|miburi",
+    "miburi|rag_gesture_retrieval",
+    "miburi|semtalk",
+    "rag_gesture_no_retrieval|rag_gesture_retrieval"
+   ]
+  },
+  "2": {
+   "n_separated": 8,
+   "half_width_ser": 32.03514574665125,
+   "separated": [
+    "camn|rag_gesture_retrieval",
+    "emage|rag_gesture_retrieval",
+    "mambatalk|miburi",
+    "miburi|rag_gesture_no_retrieval",
+    "miburi|rag_gesture_retrieval",
+    "miburi|semtalk",
+    "rag_gesture_no_retrieval|rag_gesture_retrieval",
+    "rag_gesture_retrieval|streamtalk"
+   ]
+  },
+  "mean": {
+   "n_separated": 8,
+   "half_width_ser": 31.076651683607565,
+   "separated": [
+    "camn|rag_gesture_retrieval",
+    "emage|rag_gesture_retrieval",
+    "gesturelsm|rag_gesture_retrieval",
+    "mambatalk|miburi",
+    "miburi|rag_gesture_retrieval",
+    "miburi|semtalk",
+    "rag_gesture_no_retrieval|rag_gesture_retrieval",
+    "rag_gesture_retrieval|streamtalk"
+   ]
+  }
+ }
+}

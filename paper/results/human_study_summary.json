@@ -1,0 +1,181 @@
+{
+ "description": "Aggregate results of the human study (3 raters, 150 GRW pairs; gen_ref includes the 15 repeated pairs). Agreement: fraction of decisive answers that match the majority of the other raters, bootstrap over samples (B = 2000). human_winrate: generated clip (or ground truth) vs. reference, neither/both = 0.5. No per-rater data.",
+ "agreement": {
+  "all": {
+   "judge_vs_majority_of_all_three": [
+    0.672,
+    0.588,
+    0.752
+   ],
+   "rater_vs_majority_of_other_two": [
+    0.827,
+    0.757,
+    0.886
+   ],
+   "judge_vs_majority_of_two_raters": [
+    0.77,
+    0.686,
+    0.844
+   ],
+   "n_pairs_with_majority": 137
+  },
+  "gen_ref": {
+   "judge_vs_majority_of_all_three": [
+    0.694,
+    0.589,
+    0.792
+   ],
+   "rater_vs_majority_of_other_two": [
+    0.831,
+    0.749,
+    0.902
+   ],
+   "judge_vs_majority_of_two_raters": [
+    0.787,
+    0.697,
+    0.867
+   ],
+   "n_pairs_with_majority": 85
+  },
+  "gen_gen": {
+   "judge_vs_majority_of_all_three": [
+    0.7,
+    0.478,
+    0.9
+   ],
+   "rater_vs_majority_of_other_two": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "judge_vs_majority_of_two_raters": [
+    0.75,
+    0.25,
+    1.0
+   ],
+   "n_pairs_with_majority": 20
+  },
+  "gt_ref": {
+   "judge_vs_majority_of_all_three": [
+    0.55,
+    0.316,
+    0.765
+   ],
+   "rater_vs_majority_of_other_two": [
+    0.826,
+    0.6,
+    0.968
+   ],
+   "judge_vs_majority_of_two_raters": [
+    0.652,
+    0.333,
+    0.913
+   ],
+   "n_pairs_with_majority": 20
+  },
+  "floor_ref": {
+   "judge_vs_majority_of_all_three": [
+    0.667,
+    0.385,
+    0.933
+   ],
+   "rater_vs_majority_of_other_two": [
+    0.733,
+    0.454,
+    0.93
+   ],
+   "judge_vs_majority_of_two_raters": [
+    0.767,
+    0.536,
+    0.926
+   ],
+   "n_pairs_with_majority": 12
+  }
+ },
+ "human_winrate": {
+  "generators": [
+   0.239,
+   0.188,
+   0.29
+  ],
+  "ground_truth": [
+   0.575,
+   0.449,
+   0.693
+  ]
+ },
+ "per_generator": {
+  "gesturelsm": {
+   "n_pairs": 24,
+   "judge_vs_majority_of_two_raters": [
+    0.59,
+    0.33,
+    0.79
+   ],
+   "rater_vs_majority_of_other_two": [
+    0.71,
+    0.47,
+    0.89
+   ],
+   "human_winrate": [
+    0.29,
+    0.19,
+    0.39
+   ]
+  },
+  "miburi": {
+   "n_pairs": 23,
+   "judge_vs_majority_of_two_raters": [
+    0.93,
+    0.81,
+    1.0
+   ],
+   "rater_vs_majority_of_other_two": [
+    0.9,
+    0.74,
+    1.0
+   ],
+   "human_winrate": [
+    0.26,
+    0.14,
+    0.38
+   ]
+  },
+  "rag_gesture_retrieval": {
+   "n_pairs": 24,
+   "judge_vs_majority_of_two_raters": [
+    0.76,
+    0.52,
+    0.93
+   ],
+   "rater_vs_majority_of_other_two": [
+    0.84,
+    0.67,
+    0.97
+   ],
+   "human_winrate": [
+    0.21,
+    0.12,
+    0.3
+   ]
+  },
+  "semtalk": {
+   "n_pairs": 24,
+   "judge_vs_majority_of_two_raters": [
+    0.87,
+    0.7,
+    0.97
+   ],
+   "rater_vs_majority_of_other_two": [
+    0.87,
+    0.69,
+    0.98
+   ],
+   "human_winrate": [
+    0.19,
+    0.1,
+    0.3
+   ]
+  }
+ }
+}

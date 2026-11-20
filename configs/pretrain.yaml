@@ -1,0 +1,15 @@
+# Masked-motion pretraining of the motion encoder. For reading only: the defaults of
+# `python -m mwm.train.pretrain` are the source of truth and equal these values.
+seed: 20260927
+data:
+  clips: data/clips
+  datasets: [seamless, grw]            # every fit clip (GRW no-gesture clips included); dev clips for the dev loss
+model: {d_model: 512, dilations: [1, 2, 4, 8, 16, 32], dropout: 0.1, decoder: linear 512 -> 528}
+mask: {fraction: 0.3, span: 6}         # three random 6-frame spans, topped up to 18 of 60 frames
+loss: smooth L1 on the masked frames, all 528 channels
+optimizer: {type: AdamW, lr: 3.0e-4, weight_decay: 0.01, schedule: cosine over 30 epochs, grad_clip: 1.0}
+epochs: 30
+batch: 256
+precision: bf16 autocast
+keep: lowest dev loss                  # epoch 30 in the paper, dev loss 0.1467
+out: runs/pretrain/best.pt

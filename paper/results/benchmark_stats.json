@@ -1,0 +1,13 @@
+{
+ "description": "Share of each dataset's benchmark words that occur in the training transcripts of BEAT2 speaker 2 (the training speaker of nine generators). The other columns of the benchmark table are computed from data/benchmark/benchmark.json.gz.",
+ "in_training_speech_share": {
+  "grw": 0.625,
+  "seamless": 0.31683168316831684,
+  "beat2": 0.8928571428571429
+ },
+ "n_words": {
+  "grw": 104,
+  "seamless": 101,
+  "beat2": 28
+ }
+}
