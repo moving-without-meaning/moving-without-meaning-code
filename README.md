@@ -1,6 +1,6 @@
-# [Moving Without Meaning: Benchmarking Semantic Expressiveness in Co-Speech Gesture Generation](https://moving-without-meaning.github.io/moving-without-meaning/)
+# [Moving Without Meaning: Benchmarking Semantic Expressiveness in Co-Speech Gesture Generation](https://moving-without-meaning.github.io/)
 
-[![Project page](https://img.shields.io/badge/Project-Page-2f6db5)](https://moving-without-meaning.github.io/moving-without-meaning/)
+[![Project page](https://img.shields.io/badge/Project-Page-2f6db5)](https://moving-without-meaning.github.io/)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 Anonymous Authors
